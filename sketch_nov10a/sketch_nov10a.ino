@@ -2,7 +2,7 @@
 #include <ESP8266WebServer.h>
 
 const char* ssid = "Hitesh's S24";
-const char* password = "hitesh168p";
+const char* password = "wifi password";
 
 ESP8266WebServer server(80);
 
